@@ -8,3 +8,9 @@ https://docs.github.com/en/communities/documenting-your-project-with-wikis/addin
 
 ### A Video explaining this
 https://youtu.be/bnMl0d-RcPQ?si=mLfGk1xzP33fa2gj
+
+Some Google js Coding standards:
+https://google.github.io/styleguide/jsguide.html
+
+Microsoft's coding standards:
+https://github.com/microsoft/WinObjC/wiki/Coding-Standards
